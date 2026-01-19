@@ -1,0 +1,14 @@
+python
+sql
+machine learning
+data analysis
+tensorflow
+pandas
+numpy
+deep learning
+aws
+statistics
+nlp
+power bi
+excel
+linux

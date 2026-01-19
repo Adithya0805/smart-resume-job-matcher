@@ -1,0 +1,41 @@
+Adithya K
+Ambur, Tamil Nadu | +91 8825714576 | adithyaadhi0805@gmail.com | LinkedIn:
+https://linkedin.com/in/adithya-k
+Professional Summary
+AI & Data Science graduate skilled in Python, SQL, and AWS. Experienced in developing
+AI-based applications, data visualization dashboards, and real-time analytical systems. Strong
+foundation in machine learning, NLP, and computer vision, with hands-on exposure to
+Python-based data tools. Seeking an entry-level role where I can contribute technical and
+analytical expertise to impactful data-driven projects.
+Education
+● Bachelor of Technology in Artificial Intelligence and Data Science
+Dhanalakshmi Srinivasan College of Engineering, Coimbatore, Tamil Nadu
+2021-2025
+● SSLC – Hindu Higher Secondary School, Ambur (74%) 2014 – 2021
+Technical & Soft Skills
+● Programming Languages: Python, SQL, C++, NoSQL
+● Tools & Technologies: Power BI, Excel, Git, GitHub, Jupyter Notebook
+● Cloud Platforms: AWS (EC2, S3, IAM), MongoDB Atlas
+● AI & ML: Model Development, Data Preprocessing, NLP, Computer Vision
+● Soft Skills: Problem-Solving, Teamwork, Communication, Time Management,
+Adaptability
+Projects
+1.Health Sense Nexus – AI-Based Real-Time Health Monitoring System
+Developed a real-time health monitoring system using AI and simulated IoT sensors to
+analyze patient vitals and predict anomalies.
+Technologies: Python, TensorFlow, Flask, AWS, MQTT, Power BI.
+2.Personal AI Chatbot
+Created a chatbot using Python and NLP libraries to respond to basic user queries and casual
+conversation.
+Tools: Python, NLTK, Tkinter.
+Internships & Certifications
+● AWS re/Start – Cultus
+● Prompt Engineering for GenAI – Internshala Trainings
+● Data Science Job Simulation – BCG
+● Networking Essentials – Cisco
+● Entry Level Python Programmer – Cisco
+● Web Development – CodeBind Technologies
+Personal Details
+Date of Birth: 08 May 2004
+Languages Known: English, Tamil
+Location: Ambur, Tamil Nadu
